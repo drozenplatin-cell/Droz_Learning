@@ -10,7 +10,7 @@ interface DrozLogoProps {
 }
 
 export const OFFICIAL_DROZ_LOGO_SRC =
-  '/assets/aistudio/02_Droz_Learning_Official_Logo_fdaa2f4a.webp';
+  '/assets/brand/droz-learning-logo.webp';
 
 const BRAND_LETTERS = Array.from('Droz Learning');
 
