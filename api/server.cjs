@@ -118529,7 +118529,7 @@ var requireRole = (allowedRoles) => {
 // server.ts
 import_dotenv.default.config({ path: [".env.local", ".env"] });
 var PORT = Number(process.env["PORT"] || 3e3);
-var UPLOAD_DIR = import_node_path2.default.resolve(process.cwd(), "uploads");
+var UPLOAD_DIR = process.env["VERCEL"] ? "/tmp/droz-learning-uploads" : import_node_path2.default.resolve(process.cwd(), "uploads");
 if (!import_node_fs2.default.existsSync(UPLOAD_DIR)) {
   import_node_fs2.default.mkdirSync(UPLOAD_DIR, { recursive: true });
 }

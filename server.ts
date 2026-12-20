@@ -48,7 +48,9 @@ import {
 dotenv.config({ path: ['.env.local', '.env'] });
 
 const PORT = Number(process.env['PORT'] || 3000);
-const UPLOAD_DIR = path.resolve(process.cwd(), 'uploads');
+const UPLOAD_DIR = process.env['VERCEL']
+  ? '/tmp/droz-learning-uploads'
+  : path.resolve(process.cwd(), 'uploads');
 if (!fs.existsSync(UPLOAD_DIR)) {
   fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 }
