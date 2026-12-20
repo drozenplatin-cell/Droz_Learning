@@ -1,0 +1,6 @@
+{
+  "name": "Droz Learning - Study with Droz",
+  "description": "An all-in-one educational platform from chekechea to university, featuring Droz Computer Academy, notes library, live classes, and student wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,888 @@
+# DROZ LEARNING — COMPLETE AUTONOMOUS BUILD SPECIFICATION
+## Study with Droz | Built by Droz_Developer
+
+You are the autonomous lead engineering agent responsible for completing the entire Droz Learning web application inside the current VS Code workspace.
+
+Do not merely advise me, generate a mockup, or create a landing page. Inspect the workspace, implement the actual product, integrate the features, run tests, fix errors, and prepare the application for deployment.
+
+I am the founder and content owner responsible for supplying college notes, university notes, and other academic materials. You must build the tools that allow me to upload, organize, review, and publish these materials without needing to edit source code every time.
+
+Do not ask me to remind you to finish individual features. Follow this complete specification, execute the work in logical phases, track your progress in project files, and continue until all feasible implementation work is complete.
+
+# 1. PRODUCT IDENTITY
+
+Product name: Droz Learning  
+Tagline: Study with Droz  
+Creator: Droz_Developer  
+Contact email: drozenplatin@gmail.com  
+Existing creator website: https://droz-developer-web.vercel.app/
+
+Build an original, premium, international-quality educational platform designed initially for Tanzania and expandable worldwide.
+
+The brand must feel welcoming, intelligent, trustworthy, memorable, modern, and suitable for children, teenagers, college students, university students, teachers, and parents.
+
+## Official Droz bear emblem
+
+The Droz bear is an important brand identity requirement.
+
+1. Inspect the existing project for an official Droz bear logo, SVG, image, or brand asset.
+2. Reuse the official asset if it exists.
+3. If no official asset is available, create an original, clean, friendly bear-inspired emblem suitable for an educational technology brand.
+4. Use the emblem consistently in the website header, login screen, loading experience, favicon, PWA icons, notifications where supported, and footer.
+5. Create reusable brand components so the logo can be replaced later without modifying every page.
+6. Do not substitute a generic graduation cap, generic robot, or unrelated bear image for the Droz identity.
+7. Never claim an invented logo is the original official asset if the original file was not available.
+
+Brand presentation:
+- Display “Droz Learning” prominently.
+- Use “Study with Droz” as the supporting brand line.
+- Display “Made by Droz_Developer” in the footer and About page.
+- Link the creator credit to the existing Droz_Developer website.
+- Make drozenplatin@gmail.com clickable.
+- Do not invent additional contact details or partnerships.
+
+# 2. PREMIUM 4K-READY DESIGN
+
+Build a premium responsive interface with the visual quality expected of an internationally competitive learning platform.
+
+Support high-resolution displays, including 4K monitors, while maintaining excellent performance on low-end Android phones and slower internet connections.
+
+Use:
+- Next.js App Router and TypeScript for a new project, unless the existing stack is already suitable.
+- React, Tailwind CSS, reusable accessible components, and Lucide icons where appropriate.
+- A carefully balanced color system with deep blue or indigo, teal accents, warm neutral surfaces, and restrained gradients.
+- Elegant typography, consistent spacing, refined shadows, polished cards, and smooth transitions.
+- Light and dark themes.
+- Age-appropriate visual variations.
+- A consistent design system for buttons, forms, navigation, dialogs, cards, notifications, and dashboards.
+- Responsive layouts that look excellent at mobile, tablet, laptop, desktop, and 4K resolutions.
+
+Avoid excessive animations, giant empty hero sections, oversized text that wastes space, generic template layouts, and unnecessary heavy video backgrounds.
+
+Respect reduced-motion settings and provide appropriate loading, error, success, and empty states.
+
+Create an original design rather than copying another education platform.
+
+# 3. EDUCATION LEVELS AND CURRICULUM
+
+Implement a configurable academic hierarchy.
+
+## A. Early childhood education
+
+Include these initial learning stages:
+- Baby Class.
+- Middle Class.
+- Junior Class / Pre-Primary, with configurable naming to match the applicable curriculum.
+
+Do not assume that every school uses identical class names. Allow administrators to edit class labels and curriculum mappings.
+
+Provide age-appropriate activities:
+- Alphabet recognition.
+- Phonics and early reading.
+- Numbers and counting.
+- Shapes and colors.
+- Matching games.
+- Picture-based learning.
+- Stories and rhymes.
+- Basic Kiswahili and English.
+- Listening activities and audio.
+- Simple puzzles and interactive exercises.
+- Printable worksheets.
+- Rewards for completing learning activities.
+
+Use large accessible controls, friendly illustrations, short learning sessions, and minimal reading requirements.
+
+Provide a parent or guardian experience where appropriate. Children must not be required to provide unnecessary personal information.
+
+Create a curated, locally stored starter library of original early-learning activities. Clearly distinguish original educational material from officially approved curriculum content.
+
+Do not generate hundreds of fabricated lessons and present them as authoritative curriculum resources.
+
+## B. Primary school
+
+Support Standard One through Standard Seven, with configurable curriculum levels and subjects.
+
+Provide:
+- Mathematics.
+- English.
+- Kiswahili.
+- Science.
+- Social studies and relevant curriculum subjects.
+- Reading comprehension.
+- Exercises and worksheets.
+- Topic-based lessons.
+- Revision quizzes.
+- Printable materials.
+- Age-appropriate illustrations and explanations.
+
+Allow administrators to add, rename, reorganize, and publish subjects and topics.
+
+## C. Secondary education
+
+Support:
+- Form One.
+- Form Two.
+- Form Three.
+- Form Four.
+- O-Level subjects and examination preparation.
+
+Provide topic notes, exercises, worked examples, revision questions, and past-paper resources where distribution is legally authorized.
+
+## D. Advanced secondary education
+
+Support:
+- Form Five.
+- Form Six.
+- A-Level subjects and subject combinations.
+- Detailed topic notes.
+- Structured questions.
+- Worked solutions.
+- Revision plans.
+- Examination practice.
+
+Allow the administrator to configure subject combinations rather than hard-coding them.
+
+## E. Diploma and degree education
+
+Build a flexible higher-education catalogue supporting:
+- Diploma programmes.
+- Bachelor's degree programmes.
+- Other configurable qualifications.
+- Institution.
+- Faculty or school.
+- Department.
+- Programme.
+- Academic year.
+- Semester.
+- Course or unit.
+- Topic.
+- Lecture.
+- Practical.
+- Assignment.
+- Revision material.
+
+Support different academic structures without assuming every programme has the same duration, semesters, or assessment format.
+
+## F. Vocational and professional learning
+
+Support technical education, vocational programmes, practical modules, professional learning, and short courses through the same configurable content system.
+
+# 4. INITIAL CATALOGUE OF 20 HIGHER-EDUCATION PROGRAMMES
+
+Seed the application with an editable catalogue of 20 initial programme categories. Include diploma, degree, health sciences, information technology, and business-related areas.
+
+Use these initial catalogue entries as configurable starting points:
+
+1. Health Information Science / Health Records and Information Technology.
+2. Clinical Medicine.
+3. Nursing and Midwifery.
+4. Pharmacy.
+5. Medical Laboratory Sciences.
+6. Public Health.
+7. Environmental Health Sciences.
+8. Diagnostic Radiography / Medical Imaging.
+9. Physiotherapy.
+10. Occupational Therapy.
+11. Biomedical Engineering.
+12. Health Services Management.
+13. Nutrition and Dietetics.
+14. Pharmaceutical Sciences.
+15. Computer Science.
+16. Information Technology.
+17. Software Engineering.
+18. Business Administration.
+19. Accounting and Finance.
+20. Education.
+
+These are initial programme categories, not a claim that every institution offers every programme at both diploma and degree levels.
+
+Represent qualifications separately from programmes. Where appropriate, associate a programme with multiple qualification levels, but only display combinations that have been verified by an administrator.
+
+Do not invent official course codes, institutional affiliations, accreditation, duration, entry requirements, or examination structures.
+
+Create an administration interface where I can rename programmes, add programmes, remove or archive entries, configure qualifications, and add individual course units.
+
+Populate the catalogue with clearly identified sample metadata only where necessary. Do not fabricate college lecture notes.
+
+# 5. MANDATORY ADMIN NOTE-UPLOAD SYSTEM
+
+This is one of the most important features.
+
+I must be able to upload my own college and university notes, Diploma materials, Degree materials, school notes, assignments, revision resources, and other educational files through a secure administrative dashboard.
+
+I must NOT have to open VS Code or edit source code to publish every new note.
+
+Build a dedicated administration area with a prominent “Upload New Notes” action.
+
+## Supported upload methods
+
+Implement the following where technically appropriate:
+
+1. Upload PDF files.
+2. Upload DOCX documents.
+3. Upload TXT and Markdown files.
+4. Upload images and diagrams.
+5. Create notes directly using a rich-text editor.
+6. Import multiple files in one batch.
+7. Import structured CSV metadata for bulk resource registration.
+8. Upload a ZIP containing multiple supported documents, with secure extraction and clear validation.
+9. Register video resources through authorized uploads or external links.
+10. Replace or update a published resource while preserving appropriate metadata and revision history.
+
+For formats that are not supported for direct reading or conversion, display a clear message rather than silently failing.
+
+## Upload workflow
+
+Create a polished, step-by-step interface:
+
+Step 1: Select education level.
+
+Step 2: Select qualification or class, where applicable.
+
+Step 3: Select programme or school class.
+
+Step 4: Select subject.
+
+Step 5: Select course/unit and topic.
+
+Step 6: Select resource type.
+
+Step 7: Upload the file or write the note.
+
+Step 8: Enter the title, description, author, language, academic year, semester, tags, and other relevant metadata.
+
+Step 9: Preview the document and verify that its content and formatting are correct.
+
+Step 10: Save as draft or submit for review.
+
+Step 11: Publish when ready.
+
+Provide upload progress, validation feedback, duplicate detection, retry options, and meaningful error messages.
+
+## Note completeness
+
+Never arbitrarily shorten a document or truncate long notes.
+
+Preserve original uploaded files. If a document is converted to readable web content, maintain a reliable link to the original.
+
+For long notes, use sections, a table of contents, pagination, or document viewing rather than removing content.
+
+If a conversion fails, preserve the original file and provide a download or document-viewer fallback.
+
+Support document revisions so I can correct or replace a note without losing its history.
+
+## Resource visibility
+
+Use these content states:
+- Draft.
+- Pending review.
+- Published.
+- Archived.
+
+Only authorized published resources should appear in ordinary student searches.
+
+Allow an administrator to publish updates and make them available without rebuilding or redeploying the website.
+
+New published resources must be discoverable immediately after the relevant database changes are committed and caches have been properly invalidated or refreshed.
+
+# 6. SECURE BACKEND AND STORAGE
+
+For a new project, use Supabase with PostgreSQL and secure storage unless the existing architecture offers a better suitable solution.
+
+Implement:
+- Database schema and migrations.
+- Authentication.
+- Role-based permissions.
+- Row Level Security.
+- File metadata records.
+- Private storage buckets for restricted resources.
+- Public access only for deliberately public assets.
+- Signed download URLs when appropriate.
+- Secure file access.
+- File type and size validation.
+- Safe handling of uploaded content.
+- Audit logs for sensitive administration actions.
+- Database indexes and sensible relationships.
+
+Never expose service-role keys, database credentials, or other secrets in client-side code.
+
+Never let ordinary users promote themselves to administrator.
+
+Provide a documented, secure initial administrator provisioning procedure.
+
+Use server-side authorization. Frontend visibility checks alone are insufficient.
+
+Make sure the application can be configured for a production environment without hard-coded demo credentials.
+
+# 7. REQUIRED ADMINISTRATOR DASHBOARD
+
+Build a complete administration dashboard with:
+- Overview.
+- User management.
+- Roles and permissions.
+- Education levels.
+- School classes and forms.
+- Qualifications.
+- Programmes.
+- Subjects.
+- Course units.
+- Topics.
+- Notes and resource uploads.
+- Bulk imports.
+- Document previews.
+- Content editing.
+- Publishing workflow.
+- Resource version history.
+- Quizzes and question banks.
+- Early-childhood activities.
+- Notification management.
+- Learning announcements.
+- Content reports.
+- Basic analytics.
+- Site settings.
+- Curriculum and language configuration.
+
+Add filters, sorting, search, pagination, and appropriate confirmation dialogs.
+
+The interface must be usable by a content administrator who does not know how to code.
+
+# 8. REQUIRED USER REGISTRATION
+
+Users must register or sign in before accessing personalized learning features and receiving account-specific updates.
+
+Build:
+- Registration.
+- Sign-in.
+- Sign-out.
+- Email verification where configured.
+- Password reset.
+- Secure sessions.
+- Protected routes.
+- Profile editing.
+- Account deletion or an appropriate removal workflow.
+- Clear authentication error messages.
+
+Allow public visitors to explore the public landing page and course catalogue previews, but require authentication before accessing protected resources or personalized dashboards.
+
+After registration, guide the user through onboarding.
+
+Collect only necessary information:
+- Display name.
+- Email or another supported authentication identifier.
+- Preferred interface language.
+- Education level.
+- Class, programme, or qualification, where applicable.
+- Subjects and courses of interest.
+- Preferred study times.
+- Time zone.
+- Notification preferences.
+- Study reminder preferences.
+
+For children, implement an age-appropriate guardian and consent workflow where required. Do not collect unnecessary personal data or encourage children to enter private details into public profiles.
+
+# 9. PERSONALIZED LEARNER DASHBOARD
+
+Create a polished dashboard tailored to the user's educational level.
+
+Include:
+- Welcome message and Droz bear identity.
+- Continue Learning.
+- My Classes or Programmes.
+- My Subjects.
+- My Notes.
+- New Resources.
+- Saved Bookmarks.
+- Learning Progress.
+- Quiz History.
+- Study Planner.
+- Daily Goals.
+- Upcoming Reminders.
+- Notifications.
+- Profile and Settings.
+
+For a child, use simpler navigation and more visual learning activities.
+
+For a secondary-school learner, emphasize subjects, notes, revision, and examinations.
+
+For a college or university learner, emphasize programmes, semesters, course units, lecture notes, assignments, and revision.
+
+Use real database data. Do not display fake progress or invented statistics.
+
+# 10. UNIQUE NOTIFICATION SOUND
+
+Create a recognizable, gentle, original Droz notification sound.
+
+Use an original sound asset or a simple synthesized tone where suitable. Do not use copyrighted brand notification sounds.
+
+Requirements:
+- Provide a way to enable or disable notification sounds.
+- Provide volume controls where appropriate.
+- Offer a test-sound button in settings.
+- Respect mute and device sound settings.
+- Avoid playing sounds unexpectedly during page load.
+- Follow browser autoplay restrictions.
+- Avoid repeatedly playing overlapping sounds.
+- Use a restrained, accessible visual notification alongside the sound.
+- Provide a notification history or inbox.
+
+Play the sound when a new eligible notification is received and the user's preferences allow it.
+
+Do not play notification sounds for every background refresh or every historical notification loaded from the database.
+
+# 11. NOTIFICATION CENTER AND NEW CONTENT ALERTS
+
+Implement a complete notification system.
+
+Notification categories:
+- New notes in selected subjects.
+- New resources for the user's education level.
+- New courses or lessons.
+- Updated or corrected notes.
+- New quizzes and practice materials.
+- Assignment announcements where applicable.
+- Study reminders.
+- Important administrative announcements.
+- Account and security notifications.
+
+Allow users to choose which categories they want.
+
+When an administrator publishes a resource, notify only relevant users based on their selected level, class, programme, subjects, and notification preferences.
+
+Include:
+- Unread count.
+- Mark as read.
+- Mark all as read.
+- Notification history.
+- Appropriate deep links to the relevant content.
+- Deduplication so the same event does not generate repeated notifications.
+- User preferences.
+- Server-side event handling.
+- Useful empty states.
+
+Do not send every announcement to every user by default.
+
+Do not expose private student information through notification payloads.
+
+## Browser and push notifications
+
+Implement browser notification permission requests only after a clear user action and explanation.
+
+Where supported, implement Web Push using a service worker and a properly configured push service.
+
+Provide environment-variable configuration for the required push credentials, including VAPID keys if using a compatible Web Push implementation.
+
+Document the secure setup process.
+
+If push credentials are unavailable, keep in-app notifications functional and clearly explain what is needed to activate background push notifications.
+
+Never claim browser notifications work while the browser is closed unless the actual push implementation has been configured and tested on the relevant platform.
+
+# 12. PERSONALIZED STUDY ALARM AND REMINDERS
+
+Build a study reminder system that lets each learner choose when to be reminded.
+
+During onboarding or later in Settings, allow users to:
+- Enable or disable study reminders.
+- Choose one or more reminder times.
+- Choose days of the week.
+- Set a preferred time zone.
+- Select subjects or courses.
+- Choose a reminder message style.
+- Select sound preferences.
+- Configure reminder frequency.
+- Pause reminders.
+- Set quiet hours.
+- Test the reminder experience.
+
+Provide sensible optional presets such as morning, afternoon, and evening, but allow custom schedules.
+
+When a reminder arrives:
+- Display an appropriate notification.
+- Play the Droz reminder sound when permitted.
+- Show the relevant subject or study goal.
+- Provide an action to open the learning dashboard.
+- Allow the user to snooze or dismiss where supported.
+
+Avoid spamming users or sending repeated reminders after a successful study session.
+
+## Technical requirements
+
+A browser timer alone cannot reliably wake a closed website or device.
+
+Therefore:
+- Implement in-app reminders while the application is active.
+- Use a properly configured backend scheduler and Web Push infrastructure for scheduled background reminders where supported.
+- Store schedules persistently in the database.
+- Evaluate schedules using the user's configured time zone.
+- Prevent duplicate reminder delivery.
+- Handle daylight-saving changes where relevant.
+- Respect permission status, notification preferences, and quiet hours.
+- Document platform limitations honestly.
+
+Do not claim alarms are guaranteed on a closed browser or sleeping phone unless the relevant infrastructure and device behavior have been verified.
+
+For mobile devices, design the web application to work well as an installable PWA where supported.
+
+# 13. AI LEARNING ASSISTANT
+
+Provide a configurable AI study assistant for:
+- Explaining difficult concepts.
+- Simplifying explanations for different age levels.
+- English and Kiswahili explanations.
+- Generating practice questions from selected source notes.
+- Explaining answers step by step.
+- Creating flashcards.
+- Suggesting revision plans.
+- Helping learners understand a specific section of notes.
+
+Use the complete original notes as the source of truth whenever possible.
+
+The AI must not replace or silently shorten the original note.
+
+Use server-side AI integration and environment variables.
+
+If no AI provider is configured, show a clear configuration state and keep the rest of the application functional.
+
+Never fabricate AI responses, official curricula, examination results, or citations.
+
+Apply appropriate safeguards for younger learners.
+
+# 14. QUIZZES, REVISION, AND PROGRESS
+
+Implement functional:
+- Multiple-choice quizzes.
+- True/false questions.
+- Short-answer exercises.
+- Matching activities.
+- Fill-in-the-gap activities.
+- Timed assessments where appropriate.
+- Feedback and explanations.
+- Question banks.
+- Quiz attempt history.
+- Topic-based revision.
+- Course completion tracking.
+- Flashcards.
+- Study goals.
+- Achievement badges.
+- Progress reports.
+
+Validate answers securely on the server where necessary.
+
+Do not expose protected answer keys before an assessment is submitted.
+
+Distinguish practice content from official examinations.
+
+# 15. EARLY-CHILDHOOD CONTENT MANAGEMENT
+
+Provide an age-appropriate activity builder for the administrator.
+
+Allow me to create activities with:
+- Activity title.
+- Target class.
+- Learning objective.
+- Instructions.
+- Pictures.
+- Audio.
+- Questions.
+- Answer feedback.
+- Difficulty level.
+- Completion rewards.
+- Printable worksheets.
+
+Include a small, original starter collection of activities for Baby Class, Middle Class, and Junior/Pre-Primary.
+
+Use accurate, age-appropriate language and content. Allow administrators to review and edit these starter materials.
+
+Where external curriculum resources are used, verify their origin and permissions. Do not scrape copyrighted educational material or present invented curriculum standards as official.
+
+# 16. LANGUAGE AND LOCALIZATION
+
+Support English and Kiswahili.
+
+Build a proper translation system for interface text.
+
+Allow users to change the interface language in settings.
+
+Keep language preference separate from the language of individual notes.
+
+A learner must be able to use a Kiswahili interface while reading English lecture notes, or an English interface while reading Kiswahili notes.
+
+Make curriculum terminology configurable.
+
+# 17. SEARCH, DISCOVERY, AND RESOURCE QUALITY
+
+Implement global search across authorized published resources.
+
+Support filters for:
+- Education level.
+- Class or form.
+- Qualification.
+- Programme.
+- Subject.
+- Course unit.
+- Topic.
+- Language.
+- Resource type.
+- Publication date.
+
+Provide useful search results, loading states, no-results suggestions, and pagination.
+
+Allow users to save resources and report incorrect or inappropriate content.
+
+Make uploaded notes searchable using metadata and, where appropriate, safely extracted document text.
+
+Preserve access controls when searching and downloading.
+
+# 18. PWA, PERFORMANCE, AND RESPONSIVENESS
+
+Build a responsive, installable Progressive Web App where technically appropriate.
+
+Include:
+- App manifest.
+- Suitable brand icons.
+- Service worker where required.
+- Safe caching rules.
+- Optimized assets.
+- Lazy loading.
+- Efficient data fetching.
+- Mobile-friendly navigation.
+- Readable document views.
+- Reduced unnecessary network requests.
+
+Do not cache private files or account information indiscriminately.
+
+Only claim offline access for resources that have actually been downloaded or safely cached.
+
+Maintain excellent visual quality on 4K displays without compromising performance on ordinary Android phones.
+
+# 19. SECURITY AND CHILD PRIVACY
+
+Implement secure authentication, role-based authorization, database policies, safe file uploads, input validation, output sanitization, and appropriate rate limiting.
+
+Ensure:
+- Students cannot access administrator tools.
+- Teachers can only manage authorized resources.
+- Restricted files cannot be downloaded by unauthorized users.
+- Private profiles are not publicly exposed.
+- Notification subscriptions are associated with the correct user.
+- Push credentials and AI keys remain server-side.
+- Sensitive administrative actions are logged appropriately.
+- Account deletion and data-retention policies are documented.
+- Child data collection is minimized.
+- Guardian involvement and applicable consent requirements are addressed.
+
+Provide Privacy Policy and Terms pages. Do not falsely claim regulatory compliance without verification.
+
+# 20. DATABASE ENTITIES
+
+Design and implement a maintainable relational schema covering the actual product needs.
+
+Consider:
+- profiles
+- roles
+- permissions
+- education_levels
+- classes
+- qualifications
+- programmes
+- institutions
+- subjects
+- courses
+- modules
+- topics
+- lessons
+- resources
+- resource_versions
+- resource_files
+- uploads
+- bookmarks
+- lesson_progress
+- enrollments
+- quizzes
+- questions
+- answer_options
+- quiz_attempts
+- study_plans
+- study_reminders
+- notification_preferences
+- notifications
+- push_subscriptions
+- early_learning_activities
+- content_reports
+- audit_logs
+
+Use proper foreign keys, indexes, timestamps, validation, and security policies.
+
+Do not create unnecessary duplicate data structures. Implement only the entities needed by the chosen architecture.
+
+# 21. REQUIRED APPLICATION ROUTES
+
+Implement suitable routes for:
+
+Public website:
+- Home.
+- Explore.
+- Education levels.
+- Subjects.
+- Courses.
+- Course details.
+- Resource catalogue.
+- Resource details.
+- About.
+- How it works.
+- Contact.
+- Privacy.
+- Terms.
+- Login.
+- Registration.
+- Password recovery.
+
+Learner area:
+- Dashboard.
+- My learning.
+- My courses.
+- My notes.
+- Bookmarks.
+- Study planner.
+- Flashcards.
+- Quizzes.
+- Progress.
+- Notifications.
+- Profile.
+- Settings.
+
+Administration:
+- Admin dashboard.
+- Users and permissions.
+- Curriculum.
+- Classes and qualifications.
+- Programmes and subjects.
+- Course units and topics.
+- Upload notes.
+- Bulk imports.
+- Resource editor.
+- Document preview.
+- Publication workflow.
+- Resource revisions.
+- Early-learning activities.
+- Assessments.
+- Notifications.
+- Reports.
+- Site settings.
+
+Use appropriate routes for teachers if the role is implemented.
+
+Every route must have meaningful content and correct access control. Do not create empty placeholder pages merely to increase the number of routes.
+
+# 22. SEO, ACCESSIBILITY, AND QUALITY
+
+Implement:
+- Page titles and descriptions.
+- Appropriate Open Graph metadata.
+- Sitemap and robots.txt.
+- Favicon and brand assets.
+- Semantic HTML.
+- Keyboard navigation.
+- Screen-reader labels.
+- Accessible contrast.
+- Visible focus states.
+- Responsive forms.
+- Error and success feedback.
+- Custom not-found and error pages.
+
+Prevent private dashboards, private notes, and confidential user data from being indexed by search engines.
+
+# 23. AUTONOMOUS IMPLEMENTATION WORKFLOW
+
+Execute the following phases automatically.
+
+Phase 1: Inspect the existing workspace and create an implementation plan.
+
+Phase 2: Establish the brand system, Droz bear identity, layout, navigation, and responsive public website.
+
+Phase 3: Implement database migrations, authentication, permissions, and secure storage.
+
+Phase 4: Build the education catalogue, initial 20 programme categories, and configurable school curriculum.
+
+Phase 5: Implement the administrator dashboard and complete note-upload workflow.
+
+Phase 6: Build learner onboarding, dashboards, course pages, and resource discovery.
+
+Phase 7: Implement notification preferences, in-app notification center, unique notification sound, and study reminder scheduling.
+
+Phase 8: Build early-childhood activities, quizzes, progress tracking, flashcards, and the study planner.
+
+Phase 9: Integrate configurable AI functionality and English/Kiswahili localization.
+
+Phase 10: Implement PWA functionality, performance improvements, accessibility, SEO, and security hardening.
+
+Phase 11: Run available tests, type checks, linting, and production builds. Fix errors introduced by the implementation.
+
+Phase 12: Prepare deployment documentation, environment configuration, database setup, administrator provisioning, and integration setup.
+
+Maintain a progress file in the repository, such as IMPLEMENTATION_STATUS.md, listing completed features, pending tasks, blockers, and actual test results.
+
+Read this file when resuming work so you continue from the real implementation state rather than starting over.
+
+Do not mark a feature complete unless its implementation has been verified to the extent possible.
+
+# 24. AUTONOMOUS COMPLETION RULES
+
+You must work directly in the current project workspace.
+
+Do not stop after the homepage, after creating a plan, or after generating the first group of files.
+
+Do not ask me to manually instruct you to implement features already specified here.
+
+When a task depends on unavailable external credentials:
+1. Implement the required integration.
+2. Create the appropriate environment variable examples.
+3. Provide setup documentation.
+4. Keep unrelated functionality working.
+5. Clearly report what still requires external configuration.
+
+If context or execution limits interrupt work, save progress and continue from IMPLEMENTATION_STATUS.md.
+
+Preserve existing useful code. Do not overwrite unrelated projects or destroy working features.
+
+Use sensible defaults for minor decisions instead of repeatedly asking questions.
+
+Do not invent successful test results, deployed URLs, real user counts, official course content, or working integrations.
+
+Do not create fake production accounts or expose secret credentials.
+
+At the end, provide an accurate implementation report and the exact commands required to run and deploy the project.
+
+# 25. FINAL ACCEPTANCE CRITERIA
+
+The project is not considered complete merely because it looks attractive.
+
+Verify that:
+- The public website is responsive and visually polished.
+- The Droz bear identity is integrated appropriately.
+- Registration and login work when configured.
+- Learners can select their educational level.
+- The initial 20 programme categories exist and are editable.
+- School classes and curriculum structures are configurable.
+- An administrator can upload notes without editing code.
+- Long documents are preserved without arbitrary truncation.
+- Resources can be saved as drafts and published.
+- Published resources appear in the correct learner catalogues.
+- Search and filters work.
+- User-specific notifications persist.
+- Notification sound preferences work.
+- Study reminders are stored and scheduled using the configured infrastructure.
+- Browser and push limitations are documented honestly.
+- Protected resources and administrative routes are secure.
+- Early-learning activities are age-appropriate.
+- The application builds successfully.
+- Remaining external setup requirements are documented.
+
+Now begin inspecting the workspace and execute this complete specification.
+
+Do not return only instructions for me to finish the work. Implement everything feasible yourself, test it, correct the issues, and continue until the project reaches the highest level of completion possible within the available environment.
+
+PRODUCT: Droz Learning — Study with Droz  
+BRAND: Droz bear  
+CREATOR: Droz_Developer  
+CONTACT: drozenplatin@gmail.com
