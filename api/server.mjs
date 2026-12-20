@@ -13,7 +13,6 @@ import dotenv from "dotenv";
 import multer from "multer";
 import { GoogleGenAI } from "@google/genai";
 import { and, desc, eq as eq2, inArray, or, sql } from "drizzle-orm";
-import { createServer as createViteServer } from "vite";
 
 // src/db/index.ts
 import { drizzle } from "drizzle-orm/node-postgres";
@@ -2913,6 +2912,7 @@ Student Question: ${question}`;
         res.sendFile(path.join(distPath, "index.html"));
       });
     } else {
+      const { createServer: createViteServer } = await import("vite");
       const vite = await createViteServer({
         server: { middlewareMode: true },
         appType: "spa"
