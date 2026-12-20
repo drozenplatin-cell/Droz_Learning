@@ -1,4 +1,6 @@
-import { createApp } from './server.mjs';
+import serverModule from './server.cjs';
+
+const { createApp } = serverModule;
 
 let appPromise;
 
