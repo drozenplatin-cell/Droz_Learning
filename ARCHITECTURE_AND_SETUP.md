@@ -29,13 +29,13 @@ All 20 relational tables live in `src/db/schema.ts`:
 
 To update schema changes in Cloud SQL:
 1. Edit `src/db/schema.ts`.
-2. Run Drizzle push (`npx drizzle-kit push --config=src/db/drizzle.config.ts --force` or AI Studio `UpdateSchema`).
+2. Run Drizzle push (`npx drizzle-kit push --config=src/db/drizzle.config.ts --force`).
 
 ---
 
 ## 3. Environment Variables (`.env.example`)
 
-- `GEMINI_API_KEY`: Server-side key for `/api/ai/assistant` (`@google/genai`). Configure in AI Studio **Settings > Secrets**.
+- `GEMINI_API_KEY`: Server-side key for `/api/ai/assistant` (`@google/genai`). Configure through the deployment provider's environment-variable settings.
 - `APP_URL`: Public application URL for SEO `sitemap.xml` and metadata.
 - `SQL_HOST`, `SQL_USER`, `SQL_PASSWORD`, `SQL_DB_NAME`: Cloud SQL PostgreSQL connection credentials injected automatically at runtime.
 - `PAYMENT_WEBHOOK_SECRET` *(optional)*: Required only when activating automated mobile-money/card webhooks (`/api/payments/webhook/:provider`). Until configured, webhook routes respond safely with `501 Not Yet Activated` and Computer Training uses CRDB Bank manual verification (`0152955268300` — `Ivan John Mwalongo`).

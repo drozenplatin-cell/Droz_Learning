@@ -118629,7 +118629,7 @@ function getGeminiClient() {
   if (!apiKey || apiKey === "MY_GEMINI_API_KEY") return null;
   return new GoogleGenAI2({
     apiKey,
-    httpOptions: { headers: { "User-Agent": "aistudio-build" } }
+    httpOptions: { headers: { "User-Agent": "droz-learning-server" } }
   });
 }
 async function createApp() {
